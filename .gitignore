@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+logs/
+data/seen_issues.json
+data/task_log.jsonl
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+excalidraw.log
+.claude/
+calculator.py
+test_calculator.py
+test-update-spec.md
